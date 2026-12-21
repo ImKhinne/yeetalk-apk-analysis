@@ -1,0 +1,9 @@
+work/*
+!work/.gitkeep
+__pycache__/
+*.pyc
+*.apk
+*.apks
+*.xapk
+*.dex
+*.so

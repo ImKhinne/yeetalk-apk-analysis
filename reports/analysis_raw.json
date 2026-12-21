@@ -1,0 +1,3987 @@
+{
+  "generated_at": "2026-12-21T06:16:28+00:00",
+  "manifest": {
+    "package": "com.imback.yeetalk",
+    "versionName": "2.60.0",
+    "versionCode": 1982,
+    "minSdk": 27,
+    "targetSdk": 36,
+    "compileSdk": "36",
+    "application_class": "com.imback.palpal.App",
+    "uses_cleartext_traffic": "true",
+    "allow_backup": "false",
+    "debuggable": "false",
+    "launcher_activity": "com.imback.palpal.splash.SplashActivity",
+    "permissions": [
+      "android.permission.ACCESS_ADSERVICES_AD_ID",
+      "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+      "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
+      "android.permission.ACCESS_ADSERVICES_TOPICS",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.BLUETOOTH",
+      "android.permission.BLUETOOTH_CONNECT",
+      "android.permission.CAMERA",
+      "android.permission.CHANGE_NETWORK_STATE",
+      "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+      "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+      "android.permission.INTERNET",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.READ_BASIC_PHONE_STATE",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.READ_MEDIA_AUDIO",
+      "android.permission.READ_MEDIA_IMAGES",
+      "android.permission.READ_MEDIA_VIDEO",
+      "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.VIBRATE",
+      "android.permission.WAKE_LOCK",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "com.amazon.privacypass.ATTEST",
+      "com.android.launcher.permission.INSTALL_SHORTCUT",
+      "com.android.launcher.permission.READ_SETTINGS",
+      "com.android.launcher.permission.UNINSTALL_SHORTCUT",
+      "com.android.launcher.permission.WRITE_SETTINGS",
+      "com.android.vending.BILLING",
+      "com.google.android.c2dm.permission.RECEIVE",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "com.google.android.gms.permission.AD_ID",
+      "com.imback.yeetalk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "com.oplus.ocs.permission.third"
+    ],
+    "permissions_count": 42,
+    "components_count": 257,
+    "exported_count": 16,
+    "exported_components": [
+      {
+        "type": "activity",
+        "name": "com.imback.palpal.splash.SplashActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.MAIN"
+            ],
+            "categories": [
+              "android.intent.category.LAUNCHER"
+            ],
+            "data": []
+          },
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT",
+              "android.intent.category.BROWSABLE"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}host": "splash",
+                "{http://schemas.android.com/apk/res/android}scheme": "yeetalk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.palpal.wxapi.WXEntryActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.palpal.transit.TransitActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT",
+              "android.intent.category.BROWSABLE"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}host": "transit",
+                "{http://schemas.android.com/apk/res/android}scheme": "yeetalk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.palpal.wxapi.WXPayEntryActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.bind.BindAlipayAccountActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.BROWSABLE",
+              "android.intent.category.DEFAULT"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}host": "palpal.com",
+                "{http://schemas.android.com/apk/res/android}path": "/user/realname",
+                "{http://schemas.android.com/apk/res/android}scheme": "palpal01190892"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.facebook.CustomTabActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT",
+              "android.intent.category.BROWSABLE"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}scheme": "@string/fb_login_protocol_scheme"
+              }
+            ]
+          },
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT",
+              "android.intent.category.BROWSABLE"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}host": "cct.com.imback.yeetalk",
+                "{http://schemas.android.com/apk/res/android}scheme": "fbconnect"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "provider",
+        "name": "com.facebook.FacebookContentProvider",
+        "exported": "true",
+        "permission": null,
+        "authorities": "com.facebook.app.FacebookContentProvider2548104742137659",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.flutter_container.FlutterTranslateContainerActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+        "exported": "true",
+        "permission": "com.google.android.c2dm.permission.SEND",
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "com.google.android.c2dm.intent.RECEIVE"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "service",
+        "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+        "exported": "true",
+        "permission": "com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION",
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "androidx.work.impl.background.systemjob.SystemJobService",
+        "exported": "true",
+        "permission": "android.permission.BIND_JOB_SERVICE",
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+        "exported": "true",
+        "permission": "android.permission.DUMP",
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.profileinstaller.ProfileInstallReceiver",
+        "exported": "true",
+        "permission": "android.permission.DUMP",
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "androidx.profileinstaller.action.INSTALL_PROFILE"
+            ],
+            "categories": [],
+            "data": []
+          },
+          {
+            "actions": [
+              "androidx.profileinstaller.action.SKIP_FILE"
+            ],
+            "categories": [],
+            "data": []
+          },
+          {
+            "actions": [
+              "androidx.profileinstaller.action.SAVE_PROFILE"
+            ],
+            "categories": [],
+            "data": []
+          },
+          {
+            "actions": [
+              "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.PayResultActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.AlipayResultActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.net.conn.CONNECTIVITY_CHANGE"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      }
+    ],
+    "components": [
+      {
+        "type": "activity",
+        "name": "com.imback.palpal.splash.SplashActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.MAIN"
+            ],
+            "categories": [
+              "android.intent.category.LAUNCHER"
+            ],
+            "data": []
+          },
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT",
+              "android.intent.category.BROWSABLE"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}host": "splash",
+                "{http://schemas.android.com/apk/res/android}scheme": "yeetalk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.palpal.wxapi.WXEntryActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.palpal.transit.TransitActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT",
+              "android.intent.category.BROWSABLE"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}host": "transit",
+                "{http://schemas.android.com/apk/res/android}scheme": "yeetalk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.palpal.wxapi.WXPayEntryActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.login.LoginActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.area.ChooseRegionCodeActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.login.code.InputCodeActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.register.SubmitBasicInfoActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.register.SubmitLanguageInfoActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.register.ChooseRegionActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.hobbies.SelectHobbiesActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.login.phone.InputPhoneActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.login.account.DeviceRegisteredAccountDialogActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.home.HomeActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.home.update.AppForceUpdateActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.home.real_name_auth.RealNameAuthActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.home.vpn.BlockVpnDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.relation.detail.RelationDetailActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.relation.invite.RelationInviteChooseActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.call.records.ChatCallRecordsActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.family.online.FamilyOnlineMemberDetailActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.chat.custom_face.preview.CustomFacePreviewActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.chat.custom_face.manager.CustomFaceManagerActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.chat.custom_face.add_preview.CustomFaceAddPreviewActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.media.MediaPreviewActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.create.group.ChooseGroupActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.chat.ChatActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.create.ChatMemberChooseActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.c2c.ChatSettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.group.GroupChatSettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.group.edit.UpdateGroupNameActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.group.edit.UpdateGroupIntroduceActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.group.introduce.GroupIntroduceActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.group.manager.AddGroupManagerActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.group.manager.SetGroupManagerActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.group.member.GroupMemberActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.setting.group.apply.GroupApplyActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.invite.GroupChatInviteActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.conv.greet.GreetConvListActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.chat.quote.QuotedTextMsgPreviewActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.family.setting.FamilyChatSettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.family.invite.FamilyChatInviteActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.family.invite.group.FamilyChatInviteGroupActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.family.FamilyBenefitUpgradeDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.family.FamilyChatActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.family.guide.FamilyGuideDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.call.page.ChatCallActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.call.discuss.ChatCallDiscussDialogActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.room.conv.RoomConvListDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.room.conv.RoomChatDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.chat.room.conv.RoomGreetListDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.imback.chat.call.core.ChatCallForegroundService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.call.match.CallMatchActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.call.core.CallCoreActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.imback.call.core.CallFgService",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.call.invite.CallInviteWaitingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.rtmp.video.TXScreenCapture$TXScreenCaptureAssistantActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.room.core.RoomActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.room.create.CreateRoomActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.room.share.RoomShareActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.room.finish.RoomFinishedActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.room.rain.RedPacketRainDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.room.float.HandleRoomNotificationClickActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "com.imback.room.float.FloatNotificationBroadcastReceiver",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.imback.room.record.CaptureScreenService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.imback.room.RoomForegroundService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.imback.room.float.RoomFloatFgService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.room.core.self_game.convene.RoomSelfGameConveneDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.noble.upgrade.NobleUpgradeDialogActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.celebrity_identity_card.CelebrityIdentityCardActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.test.TestActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.float_window.FloatWindowSettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.edit.avatar.HistoryAvatarPreviewActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.anti_harass.AntiHarassActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.about.AboutAppActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.blacklist.BlacklistActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.translate.SetTranslateLangActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.lang.AppLangActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.account.AccountActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.follow.FollowActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.follower.FansActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.edit.EditProfileActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.edit.EditNicknameActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.edit.lang.UpdateUserLangActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.report.ReportActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.edit.hobbies.UpdateHobbiesActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.edit.introduce.UpdateIntroduceActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.account.delete.DeleteAccountActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.account.bind.BindPhoneActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.account.bind.VerifyBindPhoneCodeActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.account.delete.DeleteAccountReasonActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.edit.avatar.UpdateAvatarActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.setting.SettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.tourist.UpdateTouristPlaceActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.vip.BuyVipActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.log.SubmitLogActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.city.UpdateSiteActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.teen_mode.TeenModeActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.teen_mode.ForgetTeenModePwdActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.teen_mode.pwd.SetTeenModePwdActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.teen_mode.pwd.ModifyTeenModePwdActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.teen_mode.CloseTeenModeActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.noble.MyNobleActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.alias.EditUserAliasActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.contact.CommonChooseContactActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.account.authentication.AuthenticationActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.notification.PushNotificationActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.account.bind.VerifyPhoneActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.setting.dark.DarkModelSettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.setting.more.MoreSettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.setting.online.HiddenOnlineSettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.homepage.gift_wall.ranking.HomepageGiftWallGiftDetailDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.homepage.OtherHomepageActivityV2",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.moment_blacklist.MomentBlackListActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.mine.HomepageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.homepage.gift_wall.detail.GiftWallDetailActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.noble.identity.NobleIdentityCardDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.vip.homepage.HomepageVipActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.visitor.UserVisitorsActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.user.account.safe.BindMoreLoginMethodDialogActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.withdraw.summary.WithdrawSummaryActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.bind.BindAlipayAccountActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.BROWSABLE",
+              "android.intent.category.DEFAULT"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}host": "palpal.com",
+                "{http://schemas.android.com/apk/res/android}path": "/user/realname",
+                "{http://schemas.android.com/apk/res/android}scheme": "palpal01190892"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.bind.BoundAlipayAccountActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.withdraw.record.WithdrawRecordActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.withdraw.apply.ConfirmWithdrawAmountActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.withdraw.apply.ConfirmWithdrawInfoActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.home.WalletActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.coin.charge.YeeCoinChargeDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.gift.GiftRecordActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.wallet.discount.DiscountPackageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.imback.google.push.GoogleFirebaseMessagingService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "com.google.firebase.MESSAGING_EVENT"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.facebook.FacebookActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.facebook.CustomTabActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT",
+              "android.intent.category.BROWSABLE"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}scheme": "@string/fb_login_protocol_scheme"
+              }
+            ]
+          },
+          {
+            "actions": [
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT",
+              "android.intent.category.BROWSABLE"
+            ],
+            "data": [
+              {
+                "{http://schemas.android.com/apk/res/android}host": "cct.com.imback.yeetalk",
+                "{http://schemas.android.com/apk/res/android}scheme": "fbconnect"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.google.login.email.InputEmailAccountActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.google.login.email.LoginByEmailActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.facebook.FacebookContentProvider",
+        "exported": "true",
+        "permission": null,
+        "authorities": "com.facebook.app.FacebookContentProvider2548104742137659",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.language.TranslateLangActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.language.NativeLanguageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.language.InterestLanguageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.language.LanguageLevelActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.language.interest.ModifyInterestLangActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.language.filter.FilterLangActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.moment.publish.PublishMomentActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.moment.like.MomentLikesActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.moment.notice.MomentNoticeActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.moment.moment.MomentActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.moment.publish.template.LoveManorMomentTemplateActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.moment.publish.statement.ChooseVideoMomentStatementOptionActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.tanslate.TranslateActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.web.CommonTransparentWebActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.web.CommonWebDialog",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.web.CommonWebActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.imback.web.MediaFileProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.mediaFileProvider",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.match.search.SearchActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.match.filter.region.FilterRegionActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.match.filter.MatchFilterSettingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "io.flutter.embedding.android.FlutterActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.idlefish.flutterboost.containers.FlutterBoostActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.flutter_container.FlutterTranslateContainerActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.flutter_container.FlutterContainerActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.ad.SplashAdActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.media.preview.PicPreviewActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.imback.media.preview.VideoPreViewActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "androidx.core.content.FileProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.fileprovider",
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.therouter.InnerTheRouterContentProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.therouter.TheRouteContentProvider",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.vungle.ads.internal.ui.VungleActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.vungle.ads.internal.embeddedbrowser.EmbeddedBrowserActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.vungle.ads.VungleProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.vungle-provider",
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "com.google.firebase.iid.FirebaseInstanceIdReceiver",
+        "exported": "true",
+        "permission": "com.google.android.c2dm.permission.SEND",
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "com.google.android.c2dm.intent.RECEIVE"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "service",
+        "name": "com.google.firebase.messaging.FirebaseMessagingService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "com.google.firebase.MESSAGING_EVENT"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "service",
+        "name": "com.google.firebase.components.ComponentDiscoveryService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.google.firebase.sessions.SessionLifecycleService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.google.android.libraries.ads.mobile.sdk.common.AdActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.google.firebase.provider.FirebaseInitProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.firebaseinitprovider",
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.luck.picture.lib.basic.PictureFileProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.luckProvider",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.luck.picture.lib.basic.PictureSelectorSupporterActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.luck.picture.lib.basic.PictureSelectorTransparentActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.blankj.utilcode.util.UtilsTransActivity4MainProcess",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.blankj.utilcode.util.UtilsTransActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.blankj.utilcode.util.UtilsFileProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.utilcode.fileprovider",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.google.android.play.core.hsdp.service.HsdpShimActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.yalantis.ucrop.UCropActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.yalantis.ucrop.UCropMultipleActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.google.mlkit.common.internal.MlKitComponentDiscoveryService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.google.mlkit.common.internal.MlKitInitProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.mlkitinitprovider",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.facebook.CustomTabMainActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTCeilingLandingPageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.IABLandingPageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTLandingPageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTPlayableLandingPageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTVideoLandingPageLink2Activity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTHistoryLandingPageActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTHistoryActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTDelegateActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTWebsiteActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdTransActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTRewardVideoActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.TTRewardWebActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.TTFullWebActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTRewardExpressVideoActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTFullScreenVideoActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTFullScreenExpressVideoActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTDynamicLinkActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.activity.single.TTAdActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+        "exported": "true",
+        "permission": "com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION",
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.android.billingclient.api.ProxyBillingActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.android.billingclient.api.ProxyBillingActivityV2",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.facebook.ads.AudienceNetworkActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.facebook.ads.AudienceNetworkContentProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.AudienceNetworkContentProvider",
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "com.google.android.gms.measurement.AppMeasurementReceiver",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.google.android.gms.measurement.AppMeasurementService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.google.android.gms.measurement.AppMeasurementJobService",
+        "exported": "false",
+        "permission": "android.permission.BIND_JOB_SERVICE",
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.google.android.gms.common.api.GoogleApiActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "androidx.startup.InitializationProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.androidx-startup",
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.facebook.internal.FacebookInitProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.FacebookInitProvider",
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "com.facebook.CurrentAccessTokenExpirationBroadcastReceiver",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "receiver",
+        "name": "com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "service",
+        "name": "androidx.work.impl.background.systemalarm.SystemAlarmService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "androidx.work.impl.background.systemjob.SystemJobService",
+        "exported": "true",
+        "permission": "android.permission.BIND_JOB_SERVICE",
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "androidx.work.impl.foreground.SystemForegroundService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.ACTION_POWER_CONNECTED",
+              "android.intent.action.ACTION_POWER_DISCONNECTED"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.BATTERY_OKAY",
+              "android.intent.action.BATTERY_LOW"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.DEVICE_STORAGE_LOW",
+              "android.intent.action.DEVICE_STORAGE_OK"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.net.conn.CONNECTIVITY_CHANGE"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.BOOT_COMPLETED",
+              "android.intent.action.TIME_SET",
+              "android.intent.action.TIMEZONE_CHANGED"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "androidx.work.impl.background.systemalarm.UpdateProxies"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+        "exported": "true",
+        "permission": "android.permission.DUMP",
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "service",
+        "name": "androidx.room.MultiInstanceInvalidationService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.aliyun.sls.android.producer.provider.SLSContentProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.sls_provider",
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "androidx.profileinstaller.ProfileInstallReceiver",
+        "exported": "true",
+        "permission": "android.permission.DUMP",
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "androidx.profileinstaller.action.INSTALL_PROFILE"
+            ],
+            "categories": [],
+            "data": []
+          },
+          {
+            "actions": [
+              "androidx.profileinstaller.action.SKIP_FILE"
+            ],
+            "categories": [],
+            "data": []
+          },
+          {
+            "actions": [
+              "androidx.profileinstaller.action.SAVE_PROFILE"
+            ],
+            "categories": [],
+            "data": []
+          },
+          {
+            "actions": [
+              "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      },
+      {
+        "type": "service",
+        "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+        "exported": "false",
+        "permission": "android.permission.BIND_JOB_SERVICE",
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.download.library.DownloadFileProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.DownloadFileProvider",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.liteav.audio2.permission.PermissionActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.tencent.rtmp.video.ScreenCaptureService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "io.agora.rtc2.extensions.MediaProjectionMgr$LocalScreenCaptureAssistantActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "io.agora.rtc2.extensions.MediaProjectionMgr$LocalScreenSharingService",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "razerdp.basepopup.BasePopupInitializer",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.github.razerdp.com.imback.yeetalk.BasePopupInitializer",
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.just.agentweb.AgentWebFileProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.AgentWebFileProvider",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5PayActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5AuthActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.PayResultActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.AlipayResultActivity",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5OpenAuthActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.APayEntranceActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "provider",
+        "name": "com.mbridge.msdk.config.component.status.MBComponentLifecycleProvider",
+        "exported": "false",
+        "permission": null,
+        "authorities": "com.imback.yeetalk.mbcomponentlifcycleprovider",
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.mbridge.msdk.config.activity.MBRewardVideoActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "service",
+        "name": "com.mbridge.msdk.config.activity.MBAdTaskWatchService",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.mbridge.msdk.activity.MBCommonActivity",
+        "exported": "false",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.mbridge.msdk.out.LoadingActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "activity",
+        "name": "com.mbridge.msdk.reward.player.MBRewardVideoActivity",
+        "exported": "unspecified",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": []
+      },
+      {
+        "type": "receiver",
+        "name": "com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver",
+        "exported": "true",
+        "permission": null,
+        "authorities": null,
+        "intent_filters": [
+          {
+            "actions": [
+              "android.net.conn.CONNECTIVITY_CHANGE"
+            ],
+            "categories": [],
+            "data": []
+          }
+        ]
+      }
+    ]
+  },
+  "features": {
+    "activities": [
+      "com.alipay.sdk.app.APayEntranceActivity",
+      "com.alipay.sdk.app.AlipayResultActivity",
+      "com.alipay.sdk.app.H5AuthActivity",
+      "com.alipay.sdk.app.H5OpenAuthActivity",
+      "com.alipay.sdk.app.H5PayActivity",
+      "com.alipay.sdk.app.PayResultActivity",
+      "com.android.billingclient.api.ProxyBillingActivity",
+      "com.android.billingclient.api.ProxyBillingActivityV2",
+      "com.blankj.utilcode.util.UtilsTransActivity",
+      "com.blankj.utilcode.util.UtilsTransActivity4MainProcess",
+      "com.bytedance.sdk.openadsdk.activity.TTFullWebActivity",
+      "com.bytedance.sdk.openadsdk.activity.TTRewardWebActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.IABLandingPageActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTAdActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdTransActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTCeilingLandingPageActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTDelegateActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTDynamicLinkActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTFullScreenExpressVideoActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTFullScreenVideoActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTHistoryActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTHistoryLandingPageActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTLandingPageActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTPlayableLandingPageActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTRewardExpressVideoActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTRewardVideoActivity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTVideoLandingPageLink2Activity",
+      "com.bytedance.sdk.openadsdk.activity.single.TTWebsiteActivity",
+      "com.facebook.CustomTabActivity",
+      "com.facebook.CustomTabMainActivity",
+      "com.facebook.FacebookActivity",
+      "com.facebook.ads.AudienceNetworkActivity",
+      "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+      "com.google.android.gms.common.api.GoogleApiActivity",
+      "com.google.android.libraries.ads.mobile.sdk.common.AdActivity",
+      "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+      "com.google.android.play.core.hsdp.service.HsdpShimActivity",
+      "com.idlefish.flutterboost.containers.FlutterBoostActivity",
+      "com.imback.ad.SplashAdActivity",
+      "com.imback.call.core.CallCoreActivity",
+      "com.imback.call.invite.CallInviteWaitingActivity",
+      "com.imback.call.match.CallMatchActivity",
+      "com.imback.chat.call.discuss.ChatCallDiscussDialogActivity",
+      "com.imback.chat.call.page.ChatCallActivity",
+      "com.imback.chat.call.records.ChatCallRecordsActivity",
+      "com.imback.chat.chat.ChatActivity",
+      "com.imback.chat.chat.custom_face.add_preview.CustomFaceAddPreviewActivity",
+      "com.imback.chat.chat.custom_face.manager.CustomFaceManagerActivity",
+      "com.imback.chat.chat.custom_face.preview.CustomFacePreviewActivity",
+      "com.imback.chat.chat.quote.QuotedTextMsgPreviewActivity",
+      "com.imback.chat.conv.greet.GreetConvListActivity",
+      "com.imback.chat.create.ChatMemberChooseActivity",
+      "com.imback.chat.create.group.ChooseGroupActivity",
+      "com.imback.chat.family.FamilyBenefitUpgradeDialog",
+      "com.imback.chat.family.FamilyChatActivity",
+      "com.imback.chat.family.guide.FamilyGuideDialog",
+      "com.imback.chat.family.invite.FamilyChatInviteActivity",
+      "com.imback.chat.family.invite.group.FamilyChatInviteGroupActivity",
+      "com.imback.chat.family.online.FamilyOnlineMemberDetailActivity",
+      "com.imback.chat.family.setting.FamilyChatSettingActivity",
+      "com.imback.chat.invite.GroupChatInviteActivity",
+      "com.imback.chat.media.MediaPreviewActivity",
+      "com.imback.chat.room.conv.RoomChatDialog",
+      "com.imback.chat.room.conv.RoomConvListDialog",
+      "com.imback.chat.room.conv.RoomGreetListDialog",
+      "com.imback.chat.setting.c2c.ChatSettingActivity",
+      "com.imback.chat.setting.group.GroupChatSettingActivity",
+      "com.imback.chat.setting.group.apply.GroupApplyActivity",
+      "com.imback.chat.setting.group.edit.UpdateGroupIntroduceActivity",
+      "com.imback.chat.setting.group.edit.UpdateGroupNameActivity",
+      "com.imback.chat.setting.group.introduce.GroupIntroduceActivity",
+      "com.imback.chat.setting.group.manager.AddGroupManagerActivity",
+      "com.imback.chat.setting.group.manager.SetGroupManagerActivity",
+      "com.imback.chat.setting.group.member.GroupMemberActivity",
+      "com.imback.flutter_container.FlutterContainerActivity",
+      "com.imback.flutter_container.FlutterTranslateContainerActivity",
+      "com.imback.google.login.email.InputEmailAccountActivity",
+      "com.imback.google.login.email.LoginByEmailActivity",
+      "com.imback.home.HomeActivity",
+      "com.imback.home.real_name_auth.RealNameAuthActivity",
+      "com.imback.home.update.AppForceUpdateActivity",
+      "com.imback.home.vpn.BlockVpnDialog",
+      "com.imback.language.InterestLanguageActivity",
+      "com.imback.language.LanguageLevelActivity",
+      "com.imback.language.NativeLanguageActivity",
+      "com.imback.language.TranslateLangActivity",
+      "com.imback.language.filter.FilterLangActivity",
+      "com.imback.language.interest.ModifyInterestLangActivity",
+      "com.imback.login.account.DeviceRegisteredAccountDialogActivity",
+      "com.imback.login.area.ChooseRegionCodeActivity",
+      "com.imback.login.hobbies.SelectHobbiesActivity",
+      "com.imback.login.login.LoginActivity",
+      "com.imback.login.login.code.InputCodeActivity",
+      "com.imback.login.login.phone.InputPhoneActivity",
+      "com.imback.login.register.ChooseRegionActivity",
+      "com.imback.login.register.SubmitBasicInfoActivity",
+      "com.imback.login.register.SubmitLanguageInfoActivity",
+      "com.imback.match.filter.MatchFilterSettingActivity",
+      "com.imback.match.filter.region.FilterRegionActivity",
+      "com.imback.match.search.SearchActivity",
+      "com.imback.media.preview.PicPreviewActivity",
+      "com.imback.media.preview.VideoPreViewActivity",
+      "com.imback.moment.like.MomentLikesActivity",
+      "com.imback.moment.moment.MomentActivity",
+      "com.imback.moment.notice.MomentNoticeActivity",
+      "com.imback.moment.publish.PublishMomentActivity",
+      "com.imback.moment.publish.statement.ChooseVideoMomentStatementOptionActivity",
+      "com.imback.moment.publish.template.LoveManorMomentTemplateActivity",
+      "com.imback.palpal.splash.SplashActivity",
+      "com.imback.palpal.transit.TransitActivity",
+      "com.imback.palpal.wxapi.WXEntryActivity",
+      "com.imback.palpal.wxapi.WXPayEntryActivity",
+      "com.imback.relation.detail.RelationDetailActivity",
+      "com.imback.relation.invite.RelationInviteChooseActivity",
+      "com.imback.room.core.RoomActivity",
+      "com.imback.room.core.self_game.convene.RoomSelfGameConveneDialog",
+      "com.imback.room.create.CreateRoomActivity",
+      "com.imback.room.finish.RoomFinishedActivity",
+      "com.imback.room.float.HandleRoomNotificationClickActivity",
+      "com.imback.room.rain.RedPacketRainDialog",
+      "com.imback.room.share.RoomShareActivity",
+      "com.imback.tanslate.TranslateActivity",
+      "com.imback.user.about.AboutAppActivity",
+      "com.imback.user.account.AccountActivity",
+      "com.imback.user.account.authentication.AuthenticationActivity",
+      "com.imback.user.account.bind.BindPhoneActivity",
+      "com.imback.user.account.bind.VerifyBindPhoneCodeActivity",
+      "com.imback.user.account.bind.VerifyPhoneActivity",
+      "com.imback.user.account.delete.DeleteAccountActivity",
+      "com.imback.user.account.delete.DeleteAccountReasonActivity",
+      "com.imback.user.account.safe.BindMoreLoginMethodDialogActivity",
+      "com.imback.user.alias.EditUserAliasActivity",
+      "com.imback.user.anti_harass.AntiHarassActivity",
+      "com.imback.user.blacklist.BlacklistActivity",
+      "com.imback.user.celebrity_identity_card.CelebrityIdentityCardActivity",
+      "com.imback.user.city.UpdateSiteActivity",
+      "com.imback.user.contact.CommonChooseContactActivity",
+      "com.imback.user.edit.EditNicknameActivity",
+      "com.imback.user.edit.EditProfileActivity",
+      "com.imback.user.edit.avatar.HistoryAvatarPreviewActivity",
+      "com.imback.user.edit.avatar.UpdateAvatarActivity",
+      "com.imback.user.edit.hobbies.UpdateHobbiesActivity",
+      "com.imback.user.edit.introduce.UpdateIntroduceActivity",
+      "com.imback.user.edit.lang.UpdateUserLangActivity",
+      "com.imback.user.float_window.FloatWindowSettingActivity",
+      "com.imback.user.follow.FollowActivity",
+      "com.imback.user.follower.FansActivity",
+      "com.imback.user.homepage.OtherHomepageActivityV2",
+      "com.imback.user.homepage.gift_wall.detail.GiftWallDetailActivity",
+      "com.imback.user.homepage.gift_wall.ranking.HomepageGiftWallGiftDetailDialog",
+      "com.imback.user.lang.AppLangActivity",
+      "com.imback.user.log.SubmitLogActivity",
+      "com.imback.user.mine.HomepageActivity",
+      "com.imback.user.moment_blacklist.MomentBlackListActivity",
+      "com.imback.user.noble.MyNobleActivity",
+      "com.imback.user.noble.identity.NobleIdentityCardDialog",
+      "com.imback.user.noble.upgrade.NobleUpgradeDialogActivity",
+      "com.imback.user.notification.PushNotificationActivity",
+      "com.imback.user.report.ReportActivity",
+      "com.imback.user.setting.SettingActivity",
+      "com.imback.user.setting.dark.DarkModelSettingActivity",
+      "com.imback.user.setting.more.MoreSettingActivity",
+      "com.imback.user.setting.online.HiddenOnlineSettingActivity",
+      "com.imback.user.teen_mode.CloseTeenModeActivity",
+      "com.imback.user.teen_mode.ForgetTeenModePwdActivity",
+      "com.imback.user.teen_mode.TeenModeActivity",
+      "com.imback.user.teen_mode.pwd.ModifyTeenModePwdActivity",
+      "com.imback.user.teen_mode.pwd.SetTeenModePwdActivity",
+      "com.imback.user.test.TestActivity",
+      "com.imback.user.tourist.UpdateTouristPlaceActivity",
+      "com.imback.user.translate.SetTranslateLangActivity",
+      "com.imback.user.vip.BuyVipActivity",
+      "com.imback.user.vip.homepage.HomepageVipActivity",
+      "com.imback.user.visitor.UserVisitorsActivity",
+      "com.imback.wallet.bind.BindAlipayAccountActivity",
+      "com.imback.wallet.bind.BoundAlipayAccountActivity",
+      "com.imback.wallet.coin.charge.YeeCoinChargeDialog",
+      "com.imback.wallet.discount.DiscountPackageActivity",
+      "com.imback.wallet.gift.GiftRecordActivity",
+      "com.imback.wallet.home.WalletActivity",
+      "com.imback.wallet.withdraw.apply.ConfirmWithdrawAmountActivity",
+      "com.imback.wallet.withdraw.apply.ConfirmWithdrawInfoActivity",
+      "com.imback.wallet.withdraw.record.WithdrawRecordActivity",
+      "com.imback.wallet.withdraw.summary.WithdrawSummaryActivity",
+      "com.imback.web.CommonTransparentWebActivity",
+      "com.imback.web.CommonWebActivity",
+      "com.imback.web.CommonWebDialog",
+      "com.luck.picture.lib.basic.PictureSelectorSupporterActivity",
+      "com.luck.picture.lib.basic.PictureSelectorTransparentActivity",
+      "com.mbridge.msdk.activity.MBCommonActivity",
+      "com.mbridge.msdk.config.activity.MBRewardVideoActivity",
+      "com.mbridge.msdk.out.LoadingActivity",
+      "com.mbridge.msdk.reward.player.MBRewardVideoActivity",
+      "com.tencent.liteav.audio2.permission.PermissionActivity",
+      "com.tencent.rtmp.video.TXScreenCapture$TXScreenCaptureAssistantActivity",
+      "com.vungle.ads.internal.embeddedbrowser.EmbeddedBrowserActivity",
+      "com.vungle.ads.internal.ui.VungleActivity",
+      "com.yalantis.ucrop.UCropActivity",
+      "com.yalantis.ucrop.UCropMultipleActivity",
+      "io.agora.rtc2.extensions.MediaProjectionMgr$LocalScreenCaptureAssistantActivity",
+      "io.flutter.embedding.android.FlutterActivity"
+    ],
+    "activities_count": 202,
+    "fragments": [
+      "AbroadLoginFragment",
+      "AcquaintanceListFragment",
+      "AgentActionFragment",
+      "AppCompatDialogFragment",
+      "BaseDialogFragment",
+      "BaseFragment",
+      "BaseKtDialogFragment",
+      "BaseKtFragment",
+      "BottomSheetDialogFragment",
+      "ChatCallInviteFragment",
+      "ChatChoseConvFragment",
+      "ChatChoseFansFragment",
+      "ChatContainerFragment",
+      "CommonDialogFragment",
+      "CommonFamilyWebFragment",
+      "CommonMvpFragment",
+      "CommonWebFragment",
+      "ContactConvListFragment",
+      "ContactFansListFragment",
+      "ConvListHomeFragment",
+      "DialogFragment",
+      "DiscountPackageFragment",
+      "EditRoomAnnouncementDialogFragment",
+      "EditRoomTopicDialogFragment",
+      "EditTextPreferenceDialogFragment",
+      "ErrorDialogFragment",
+      "FacebookDialogFragment",
+      "FamilyChatContainerFragment",
+      "FamilyChatInviteConvFragment",
+      "FamilyChatInviteFansFragment",
+      "FamilyChatTabMessageFragment",
+      "FlutterBoostFragment",
+      "FlutterFragment",
+      "Fragment",
+      "GiftWallCollectedFragment",
+      "GiftWallNotCollectFragment",
+      "GiftWallSetFragment",
+      "GreetConvListFragment",
+      "HomepageGiftWallFragment",
+      "HomepageMomentFragment",
+      "HomepageProfileFragment",
+      "HomepageRelationFragment",
+      "ListFragment",
+      "ListPreferenceDialogFragment",
+      "LoginFragment",
+      "MatchFragment",
+      "MediaPickerFragment",
+      "MomentHomeFragment",
+      "MultiSelectListPreferenceDialogFragment",
+      "MutualFollowsFriendsFragment",
+      "MyNobleFragment",
+      "OtherHomepageMomentFragment",
+      "OtherHomepageProfileFragment",
+      "OtherHomepageRelationFragment",
+      "PictureCommonFragment",
+      "PictureOnlyCameraFragment",
+      "PictureSelectorFragment",
+      "PictureSelectorPreviewFragment",
+      "PictureSelectorSystemFragment",
+      "PreferenceDialogFragment",
+      "PreferenceFragment",
+      "RelationInviteConvFragment",
+      "RelationInviteFansFragment",
+      "ReportFragment",
+      "RequestManagerFragment",
+      "RoomCoreFragment",
+      "RoomFinishedFragment",
+      "RoomGiftBackpackFragment",
+      "RoomGiftPanelFragment",
+      "RoomHomeListFragment",
+      "RoomHomeV2Fragment",
+      "RoomInfoEditFragment",
+      "RoomMysticAppearFragment",
+      "RoomSelfGameInviteConvFragment",
+      "RoomSelfGameInviteDialogFragment",
+      "RoomSelfGameInviteFollowerFragment",
+      "RoomShareConvFragment",
+      "SingleGiftCollectGetRankFragment",
+      "SingleGiftCollectTotalRankFragment",
+      "SupportErrorDialogFragment",
+      "SupportRequestManagerFragment",
+      "TrackFragment",
+      "UCropFragment",
+      "VipAuthorityInfoFragment",
+      "VipChargeFragment",
+      "WalletYeeBeanFragment",
+      "WalletYeeCoinFragment",
+      "WebViewFragment",
+      "YeeCoinChargeFragment",
+      "YeeCoinNativeChargeFragment",
+      "YeeCoinWebChargeFragment"
+    ],
+    "fragments_count": 91,
+    "libraries": [
+      "Agora RTC",
+      "Alipay SDK",
+      "Dart AOT (Flutter app)",
+      "Firebase",
+      "Firebase Crashlytics",
+      "Flutter",
+      "Flutter engine",
+      "ML Kit",
+      "ML Kit Language ID",
+      "Meta Audience Network",
+      "Protobuf",
+      "Tencent Bugly",
+      "Tencent IM SDK",
+      "Tencent LiteAV/TRTC",
+      "Tencent MMKV",
+      "Zego RTC"
+    ],
+    "bottom_nav_tabs": [
+      "chat",
+      "match",
+      "mine",
+      "moment",
+      "room"
+    ],
+    "dart_modules": {
+      "page/manor": 144,
+      "model": 123,
+      "page/room": 120,
+      "page/pet": 64,
+      "page/decorate": 32,
+      "page/relation": 32,
+      "page/love_manor": 28,
+      "common/widget": 25,
+      "page/gift_wall": 21,
+      "common/type": 15,
+      "generated/intl": 10,
+      "common/utils": 8,
+      "common/svga_player": 5,
+      "common/base": 4,
+      "common/native": 4,
+      "common/helper": 3,
+      "common/net": 3,
+      "page/user": 3,
+      "common/styles": 1,
+      "generated/l10n.dart": 1,
+      "generated/assets.dart": 1,
+      "main.dart": 1,
+      "router_map.dart": 1,
+      "common/state": 1,
+      "common/router": 1,
+      "common/constant": 1,
+      "generated/json": 1,
+      "page/web": 1,
+      "common/dao": 1,
+      "page/webview_container_page.dart": 1
+    },
+    "dart_module_paths": [
+      "generated/assets.dart",
+      "generated/intl",
+      "generated/json",
+      "generated/l10n.dart",
+      "main.dart",
+      "model",
+      "page/decorate",
+      "page/gift_wall",
+      "page/love_manor",
+      "page/manor",
+      "page/pet",
+      "page/relation",
+      "page/room",
+      "page/user",
+      "page/web",
+      "page/webview_container_page.dart",
+      "router_map.dart"
+    ],
+    "dart_crypto_indicators": [
+      "EncryptResponseInterceptor",
+      "aesEncryptReqDody",
+      "AesHeader",
+      "pointycastle",
+      "dio",
+      "protobuf"
+    ],
+    "top_packages": [
+      [
+        "com/google/android",
+        4788
+      ],
+      [
+        "com/mbridge/msdk",
+        3661
+      ],
+      [
+        "com/bytedance/sdk",
+        3354
+      ],
+      [
+        "com/google/common",
+        1925
+      ],
+      [
+        "com/imback/chat",
+        1149
+      ],
+      [
+        "com/tencent/thumbplayer",
+        885
+      ],
+      [
+        "com/imback/room",
+        822
+      ],
+      [
+        "com/google/crypto",
+        794
+      ],
+      [
+        "com/tencent/imsdk",
+        755
+      ],
+      [
+        "com/tencent/ugc",
+        748
+      ],
+      [
+        "com/imback/user",
+        746
+      ],
+      [
+        "com/vungle/ads",
+        716
+      ],
+      [
+        "com/tencent/liteav",
+        638
+      ],
+      [
+        "com/bytedance/adsdk",
+        635
+      ],
+      [
+        "org/chromium/net",
+        567
+      ],
+      [
+        "com/imback/commonbase",
+        555
+      ],
+      [
+        "androidx/datastore/preferences",
+        540
+      ],
+      [
+        "com/google/firebase",
+        513
+      ],
+      [
+        "org/xbill/DNS",
+        489
+      ],
+      [
+        "io/agora/rtc2",
+        437
+      ]
+    ]
+  },
+  "urls": {
+    "total_unique_urls": 634,
+    "schemes": {
+      "http": 196,
+      "https": 394
+    },
+    "api_candidate_hosts": [
+      {
+        "host": "www.webrtc.org",
+        "count": 16,
+        "noise": false,
+        "examples": [
+          "http://www.webrtc.org/experiments/rtp-hdrext/abs-capture-time",
+          "http://www.webrtc.org/experiments/rtp-hdrext/generic-frame-descriptor",
+          "http://www.webrtc.org/experiments/rtp-hdrext/meta-data-01",
+          "http://www.webrtc.org/experiments/rtp-hdrext/color-space",
+          "http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time"
+        ]
+      },
+      {
+        "host": "www.googleapis.com",
+        "count": 13,
+        "noise": false,
+        "examples": [
+          "https://www.googleapis.com/auth/userinfo.profile",
+          "https://www.googleapis.com/auth/drive.appdata",
+          "https://www.googleapis.com/auth/plus.login",
+          "https://www.googleapis.com/auth/drive",
+          "https://www.googleapis.com/auth/games.firstparty"
+        ]
+      },
+      {
+        "host": "test-api.palpalapp.com",
+        "count": 2,
+        "noise": false,
+        "examples": [
+          "https://test-api.palpalapp.com/",
+          "https://test-api.palpalapp.com/2-ci"
+        ]
+      },
+      {
+        "host": "appapi-gray.palpalapp.com",
+        "count": 2,
+        "noise": false,
+        "examples": [
+          "https://appapi-gray.palpalapp.com/",
+          "https://appapi-gray.palpalapp.com/adxRedoTextIntentKV2MiyerkulesInviteEvento"
+        ]
+      },
+      {
+        "host": "appapi.palpalapp.com",
+        "count": 2,
+        "noise": false,
+        "examples": [
+          "https://appapi.palpalapp.com/",
+          "https://appapi.palpalapp.com/DioExceptionDecorateStoreData.fromJsonall_rest_imageBaseMac"
+        ]
+      },
+      {
+        "host": "api.flutter.dev",
+        "count": 2,
+        "noise": false,
+        "examples": [
+          "https://api.flutter.dev/flutter/dart-ui/ChannelBuffers-class.html",
+          "https://api.flutter.dev/flutter/material/Scaffold/of.html"
+        ]
+      },
+      {
+        "host": "crt.usertrust.com",
+        "count": 2,
+        "noise": false,
+        "examples": [
+          "http://crt.usertrust.com/AddTrustExternalCARoot.p7c09",
+          "http://crt.usertrust.com/AddTrustUTNSGCCA.crt0%"
+        ]
+      },
+      {
+        "host": "joda-time.sourceforge.net",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "http://joda-time.sourceforge.net/apidocs/org/joda/time/format/ISODateTimeFormat.html#dateTime("
+        ]
+      },
+      {
+        "host": "imasdk.googleapis.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://imasdk.googleapis.com/admob/sdkloader/native_video.html"
+        ]
+      },
+      {
+        "host": "fonts.googleapis.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://fonts.googleapis.com"
+        ]
+      },
+      {
+        "host": "lh3.googleusercontent.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://lh3.googleusercontent.com"
+        ]
+      },
+      {
+        "host": "api16-access-ttp.tiktokpangle.us",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://api16-access-ttp.tiktokpangle.us/service/2/app_log/"
+        ]
+      },
+      {
+        "host": "api16-access-sg.pangle.io",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://api16-access-sg.pangle.io/api/ad/union/sdk/get_ads/?aid=1371&device_platform=android&version_code=4250"
+        ]
+      },
+      {
+        "host": "fcmregistrations.googleapis.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://fcmregistrations.googleapis.com/v1/projects/"
+        ]
+      },
+      {
+        "host": "sdk-im-1252463788.cos.ap-hongkong.myqcloud.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://sdk-im-1252463788.cos.ap-hongkong.myqcloud.com/download/plus/9.1.7822/"
+        ]
+      },
+      {
+        "host": "sdk-im-1252463788.file.myqcloud.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://sdk-im-1252463788.file.myqcloud.com/download/plus/9.1.7822/"
+        ]
+      },
+      {
+        "host": "im.sdk.qcloud.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://im.sdk.qcloud.com/download/plus/9.1.7822/"
+        ]
+      },
+      {
+        "host": "sdk-im-1252463788.cos.accelerate.myqcloud.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "https://sdk-im-1252463788.cos.accelerate.myqcloud.com/download/plus/9.1.7822/"
+        ]
+      },
+      {
+        "host": "www.gimp.org",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "http://www.gimp.org/xmp/"
+        ]
+      },
+      {
+        "host": "crl.usertrust.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "http://crl.usertrust.com/AddTrustExternalCARoot.crl0"
+        ]
+      },
+      {
+        "host": "crl.ws.symantec.com",
+        "count": 1,
+        "noise": false,
+        "examples": [
+          "http://crl.ws.symantec.com/universal-root.crl0"
+        ]
+      }
+    ]
+  },
+  "retrofit": {
+    "endpoints": [],
+    "headers": [],
+    "base_urls": [
+      " + this.f3967c + ",
+      "https://config.ads.vungle.com/"
+    ]
+  },
+  "secrets": {
+    "firebase_config": {
+      "default_web_client_id": "727936669118-0l5f54qva6bengii3f985iljbsrc3jbp.apps.googleusercontent.com",
+      "firebase_database_url": "https://palpal-db088.firebaseio.com",
+      "gcm_defaultSenderId": "727936669118",
+      "google_api_key": "AIzaSyA4nKSdMjCQubF94Css-gwtTnETr7EXT8c",
+      "google_app_id": "1:727936669118:android:3537a463cb597cb11495ef",
+      "google_crash_reporting_api_key": "AIzaSyA4nKSdMjCQubF94Css-gwtTnETr7EXT8c",
+      "google_storage_bucket": "palpal-db088.appspot.com",
+      "project_id": "palpal-db088"
+    },
+    "findings": [
+      {
+        "type": "google_api_key",
+        "name": "google_api_key",
+        "classification": "public_sdk_key_likely",
+        "value_redacted": "AIza...XT8c",
+        "sha256": "9f72949fe3266d34b8e2a2cdbc4cf76e7a570769b58d79b9ab932dc4293138a8",
+        "length": 39,
+        "source": "res/values/strings.xml"
+      },
+      {
+        "type": "named_secret",
+        "name": "AppKey",
+        "classification": "public_sdk_key_likely",
+        "value_redacted": "0DOU...LYU3",
+        "sha256": "128253ee0302a15bb03c9cd4311825f6a256877aa4cbb26554f1972530de2d4b",
+        "length": 16,
+        "source": "dex/classes8.dex"
+      }
+    ],
+    "third_party_identifiers": [
+      {
+        "name": "default_web_client_id",
+        "value_redacted": "7279....com",
+        "sha256": "e54abeaa834f38be52acca9d8eb810ad5fcc2ee571605626e1e6078c898014b6",
+        "length": 72,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "facebook_app_id",
+        "value_redacted": "2548...7659",
+        "sha256": "c637e5bd6a56c8b5073940baa22ef92779e8af2b13e6f7cb31bd28eef4bccb17",
+        "length": 16,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "facebook_app_token",
+        "value_redacted": "0cb0...d230",
+        "sha256": "4ad2f23186567929da95fa52277b4c8202b65ba94e692ccc7abdff881eda77b0",
+        "length": 32,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "firebase_database_url",
+        "value_redacted": "http....com",
+        "sha256": "811bf4484a983242a329473fed8f3855f1e99f0ca961a8302e95cfa9ca4b8b8f",
+        "length": 35,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "gcm_defaultSenderId",
+        "value_redacted": "7279...9118",
+        "sha256": "6f3bcfae3a03ed19f82c301611c42d7876ef0f7b418fa47338baf9b40938afaf",
+        "length": 12,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "google_api_key",
+        "value_redacted": "AIza...XT8c",
+        "sha256": "9f72949fe3266d34b8e2a2cdbc4cf76e7a570769b58d79b9ab932dc4293138a8",
+        "length": 39,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "google_app_id",
+        "value_redacted": "1:72...95ef",
+        "sha256": "4608d553e6901743a11e3ad0006c3faea3ebbc2be1beb60bd81132dd81ef82cb",
+        "length": 45,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "google_crash_reporting_api_key",
+        "value_redacted": "AIza...XT8c",
+        "sha256": "9f72949fe3266d34b8e2a2cdbc4cf76e7a570769b58d79b9ab932dc4293138a8",
+        "length": 39,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "google_storage_bucket",
+        "value_redacted": "palp....com",
+        "sha256": "c8a629b51ad431ec8566e016f172654756d5f66636483b58592942600da876c8",
+        "length": 24,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "project_id",
+        "value_redacted": "palp...b088",
+        "sha256": "43c1988f15fccf9248ddfcedf044441cd9a04d27f4de734a8c65163e1cfb024d",
+        "length": 12,
+        "source": "res/values/strings.xml",
+        "classification": "public_client_identifier"
+      },
+      {
+        "name": "com.google.android.gms.ads.APPLICATION_ID",
+        "value_redacted": "ca-a...7453",
+        "sha256": "e7ab92c4dfb41defd5372d2acf0af8d9d73c7d2bcfd16bdebcff8c0b098a9ae8",
+        "length": 38,
+        "source": "AndroidManifest.xml",
+        "classification": "public_client_identifier"
+      }
+    ]
+  },
+  "native": [
+    {
+      "abi": "arm64-v8a",
+      "name": "libBugly.so",
+      "size": 190656
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libBugly_Native.so",
+      "size": 195200
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libImSDK.so",
+      "size": 4023424
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libZegoConnection.so",
+      "size": 4231344
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libagora-fdkaac.so",
+      "size": 723256
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libagora-ffmpeg.so",
+      "size": 6235896
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libagora-rtc-sdk.so",
+      "size": 31229264
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libagora-soundtouch.so",
+      "size": 198496
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libagora_audio_beauty_extension.so",
+      "size": 2109024
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libagora_clear_vision_extension.so",
+      "size": 4417696
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libagora_screen_capture_extension.so",
+      "size": 411712
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libalinetworkdiagnosis.so",
+      "size": 100520
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libaosl.so",
+      "size": 561176
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libapminsighta.so",
+      "size": 102256
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libapminsightb.so",
+      "size": 124352
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libapp.so",
+      "size": 12911520
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libbuffer_pgl.so",
+      "size": 9000
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libcrashlytics-common.so",
+      "size": 864920
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libcrashlytics-handler.so",
+      "size": 222248
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libcrashlytics-trampoline.so",
+      "size": 4928
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libcrashlytics.so",
+      "size": 232152
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libdatastore_shared_counter.so",
+      "size": 7112
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libffavc.so",
+      "size": 1161456
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libfile_lock_pgl.so",
+      "size": 6312
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libflutter.so",
+      "size": 10714752
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libglog.so",
+      "size": 959536
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "liblanguage_id_l2c_jni.so",
+      "size": 1035408
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libliteavsdk.so",
+      "size": 15310056
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libmmkv.so",
+      "size": 589272
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libnms.so",
+      "size": 342232
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libpag.so",
+      "size": 3370784
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libpglarmor.so",
+      "size": 68776
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libsls_producer.so",
+      "size": 175504
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libtcpcore-master.so",
+      "size": 2528016
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libtcpdownloadproxy.so",
+      "size": 2613176
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libtcpthirdparties-master.so",
+      "size": 329808
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libtt_ugen_layout.so",
+      "size": 440672
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libtxffmpeg.so",
+      "size": 2606608
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libtxsoundtouch.so",
+      "size": 194344
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libumeng-spy.so",
+      "size": 398472
+    },
+    {
+      "abi": "arm64-v8a",
+      "name": "libyeetalk-core.so",
+      "size": 4464
+    }
+  ],
+  "protos": [
+    {
+      "path": "unknown/Log.proto",
+      "size": 374
+    },
+    {
+      "path": "unknown/client_analytics.proto",
+      "size": 2982
+    },
+    {
+      "path": "unknown/google/protobuf/any.proto",
+      "size": 6154
+    },
+    {
+      "path": "unknown/google/protobuf/api.proto",
+      "size": 7728
+    },
+    {
+      "path": "unknown/google/protobuf/duration.proto",
+      "size": 4892
+    },
+    {
+      "path": "unknown/google/protobuf/empty.proto",
+      "size": 2363
+    },
+    {
+      "path": "unknown/google/protobuf/field_mask.proto",
+      "size": 8185
+    },
+    {
+      "path": "unknown/google/protobuf/source_context.proto",
+      "size": 2341
+    },
+    {
+      "path": "unknown/google/protobuf/struct.proto",
+      "size": 3778
+    },
+    {
+      "path": "unknown/google/protobuf/timestamp.proto",
+      "size": 6449
+    },
+    {
+      "path": "unknown/google/protobuf/type.proto",
+      "size": 6367
+    },
+    {
+      "path": "unknown/google/protobuf/wrappers.proto",
+      "size": 4044
+    },
+    {
+      "path": "unknown/messaging_event.proto",
+      "size": 2381
+    },
+    {
+      "path": "unknown/messaging_event_extension.proto",
+      "size": 883
+    }
+  ],
+  "assets": {
+    "config_files": [
+      {
+        "path": "assets/countries.json",
+        "size": 9731
+      },
+      {
+        "path": "assets/family_guide.json",
+        "size": 1054
+      },
+      {
+        "path": "assets/lav_call_speaking.json",
+        "size": 9088
+      },
+      {
+        "path": "assets/lav_contacts_empty.json",
+        "size": 196158
+      },
+      {
+        "path": "assets/lav_conv_list_room_active.json",
+        "size": 16765
+      },
+      {
+        "path": "assets/lav_empty_like.json",
+        "size": 177049
+      },
+      {
+        "path": "assets/lav_fans_empty.json",
+        "size": 225575
+      },
+      {
+        "path": "assets/lav_follow_empty.json",
+        "size": 281135
+      },
+      {
+        "path": "assets/lav_home_tab_chat.json",
+        "size": 14016
+      },
+      {
+        "path": "assets/lav_home_tab_chat_dark.json",
+        "size": 14592
+      },
+      {
+        "path": "assets/lav_home_tab_match.json",
+        "size": 11440
+      },
+      {
+        "path": "assets/lav_home_tab_match_dark.json",
+        "size": 11806
+      },
+      {
+        "path": "assets/lav_home_tab_mine.json",
+        "size": 13039
+      },
+      {
+        "path": "assets/lav_home_tab_mine_dark.json",
+        "size": 13562
+      },
+      {
+        "path": "assets/lav_home_tab_moment.json",
+        "size": 14591
+      },
+      {
+        "path": "assets/lav_home_tab_moment_dark.json",
+        "size": 15110
+      },
+      {
+        "path": "assets/lav_home_tab_room.json",
+        "size": 63536
+      },
+      {
+        "path": "assets/lav_home_tab_room_dark.json",
+        "size": 77635
+      },
+      {
+        "path": "assets/lav_homepage_room.json",
+        "size": 15391
+      },
+      {
+        "path": "assets/lav_interact_under_accept.json",
+        "size": 5679
+      },
+      {
+        "path": "assets/lav_loading.json",
+        "size": 81837
+      },
+      {
+        "path": "assets/lav_match_in_video_room_avatar.json",
+        "size": 20937
+      },
+      {
+        "path": "assets/lav_match_in_video_room_btn.json",
+        "size": 68568
+      },
+      {
+        "path": "assets/lav_moment_follow.json",
+        "size": 34691
+      },
+      {
+        "path": "assets/lav_moment_list_item_like.json",
+        "size": 8682
+      },
+      {
+        "path": "assets/lav_msg_loading.json",
+        "size": 16932
+      },
+      {
+        "path": "assets/lav_msg_room_opening_other.json",
+        "size": 25222
+      },
+      {
+        "path": "assets/lav_msg_room_opening_self.json",
+        "size": 25503
+      },
+      {
+        "path": "assets/lav_room_applying.json",
+        "size": 14190
+      },
+      {
+        "path": "assets/lav_room_home_load_more.json",
+        "size": 26236
+      },
+      {
+        "path": "assets/lav_room_speaking.json",
+        "size": 1438
+      },
+      {
+        "path": "assets/lav_room_video_speaking.json",
+        "size": 18924
+      },
+      {
+        "path": "assets/lav_room_vip_speaking.json",
+        "size": 6355
+      },
+      {
+        "path": "assets/lav_search_empty.json",
+        "size": 208132
+      },
+      {
+        "path": "assets/lav_sound_msg_recording.json",
+        "size": 4998
+      },
+      {
+        "path": "assets/lav_user_in_room.json",
+        "size": 4707
+      },
+      {
+        "path": "assets/lav_video_list_national_bg.json",
+        "size": 8701
+      },
+      {
+        "path": "assets/lav_video_room_list.json",
+        "size": 15506
+      },
+      {
+        "path": "assets/mbridge_download_dialog_view.xml",
+        "size": 25224
+      },
+      {
+        "path": "assets/noble_title_data.json",
+        "size": 1677
+      },
+      {
+        "path": "assets/noble_upgrade_data.json",
+        "size": 935
+      },
+      {
+        "path": "assets/room_meteor_bg.json",
+        "size": 5005
+      },
+      {
+        "path": "assets/rv_binddatas.xml",
+        "size": 2072
+      },
+      {
+        "path": "assets/therouter/routeMap.json",
+        "size": 30003
+      },
+      {
+        "path": "assets/flutter_assets/AssetManifest.json",
+        "size": 250984
+      },
+      {
+        "path": "assets/flutter_assets/FontManifest.json",
+        "size": 300
+      },
+      {
+        "path": "assets/template/metadata.json",
+        "size": 660
+      },
+      {
+        "path": "assets/template/big201/Root_1.xml",
+        "size": 9507
+      },
+      {
+        "path": "assets/template/big201/Root_2.xml",
+        "size": 9913
+      },
+      {
+        "path": "assets/template/customWebview/Root_1.xml",
+        "size": 2294
+      },
+      {
+        "path": "assets/template/customWebview/Root_2.xml",
+        "size": 2294
+      },
+      {
+        "path": "assets/template/ec404/Root_1.xml",
+        "size": 16238
+      },
+      {
+        "path": "assets/template/ec404/Root_2.xml",
+        "size": 16320
+      },
+      {
+        "path": "assets/template/ec404/more_offer_item.xml",
+        "size": 1129
+      },
+      {
+        "path": "assets/template/ecPlayable/Root_1.xml",
+        "size": 7858
+      },
+      {
+        "path": "assets/template/ecPlayable/Root_2.xml",
+        "size": 7858
+      },
+      {
+        "path": "assets/template/video202/Root_1.xml",
+        "size": 17210
+      },
+      {
+        "path": "assets/template/video202/Root_2.xml",
+        "size": 17778
+      },
+      {
+        "path": "assets/template/video904/Root_1.xml",
+        "size": 17577
+      },
+      {
+        "path": "assets/template/video904/Root_2.xml",
+        "size": 17575
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_loading.json",
+        "size": 81837
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_manor_pet_start_travel_anim.json",
+        "size": 52656
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_moment_like.json",
+        "size": 117888
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_search_empty.json",
+        "size": 208132
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_lottery_bg.json",
+        "size": 703496
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_lottery_btn_fg.json",
+        "size": 347965
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_adventure_lottery_bg/data.json",
+        "size": 22440
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_adventure_lottery_start/data.json",
+        "size": 23997
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_enter_adventure_bg/data.json",
+        "size": 19703
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_enter_adventure_content/data.json",
+        "size": 47762
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_lottery_result_dialog_fg/data.json",
+        "size": 30004
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_normal_lottery_bg/data.json",
+        "size": 17130
+      },
+      {
+        "path": "assets/flutter_assets/assets/lottie/lav_space_normal_lottery_start/data.json",
+        "size": 77449
+      }
+    ],
+    "extensions": {
+      ".webp": 1067,
+      ".png": 837,
+      ".json": 58,
+      ".svga": 53,
+      ".pag": 22,
+      ".xml": 15,
+      ".jpg": 10,
+      ".ttf": 9,
+      ".mp3": 5,
+      "<none>": 2,
+      ".zip": 1,
+      ".mp4": 1,
+      ".dex": 1,
+      ".prof": 1,
+      ".profm": 1,
+      ".bin": 1,
+      ".z": 1,
+      ".otf": 1,
+      ".frag": 1
+    }
+  }
+}

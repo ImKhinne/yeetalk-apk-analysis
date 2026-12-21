@@ -1,0 +1,7 @@
+# analyze_apk.py hanya memakai Python standard library.
+# Paket berikut diinstal untuk verifikasi/analisis tambahan:
+pyaxmlparser
+androguard
+requests
+protobuf
+cryptography
